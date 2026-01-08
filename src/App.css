@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-theme-red: #F65261;
+  --color-theme-dark: #424242;
+  --color-theme-darker: #232323;
+  --color-theme-gray: #555555;
+  --color-theme-white: #FFFFFF;
+}
+
+@layer base {
+  button {
+    all: unset;
+    box-sizing: border-box;
+    cursor: pointer;
+  }
+}
