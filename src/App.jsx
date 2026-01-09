@@ -1,10 +1,8 @@
-import './App.css'
-
+import Home from "./pages/home.jsx";
 
 function App() {
   return (
-    <div>Hello world</div>
-
+    <Home/>
 )}
 
 export default App
