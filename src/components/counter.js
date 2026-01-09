@@ -21,11 +21,18 @@ class Counter extends React.Component {
       "div",
       {
         id: "counter",
+        className: "flex items-center justify-center text-theme-white"
       },
-      "The count is",
+      "The count is ",
         this.state.count,
-      React.createElement("button", { onClick: this.handleIncrement }, "+"),
-      React.createElement("button", { onClick: this.handleDecrement }, "-")
+      React.createElement("button", {
+        onClick: this.handleIncrement,
+        className: "bg-theme-red ml-2 p-4 rounded-lg"
+      }, "+"),
+      React.createElement("button", {
+        onClick: this.handleDecrement,
+        className: "bg-theme-red ml-2 p-4 rounded-lg"
+      }, "-")
     );
   }
 }
