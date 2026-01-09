@@ -7,11 +7,3 @@
   --color-theme-gray: #555555;
   --color-theme-white: #FFFFFF;
 }
-
-@layer base {
-  button {
-    all: unset;
-    box-sizing: border-box;
-    cursor: pointer;
-  }
-}
